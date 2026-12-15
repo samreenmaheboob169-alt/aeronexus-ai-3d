@@ -1,0 +1,6 @@
+{
+  "name": "AeroNexus AI",
+  "description": "Advanced Autonomous Quadcopter Design, Aerospace Research, 6-DoF Flight Dynamics, and Digital Twin Simulation Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
